@@ -1,0 +1,12 @@
+| Pages          | User      | Description                                                                                                   | Screenshot             |
+|----------------|-----------|---------------------------------------------------------------------------------------------------------------|------------------------|
+| Home           | Student & Instructor   | Landing page displaying available courses, options to filter, and search features.                            |  [Landing Page](https://drive.google.com/file/d/19PFrX-1s-3OXSfPcSL5YXNJs3x-Eq1XG/view?usp=sharing) |
+| Registration   | Student & Instructor   | Page where new users can register by entering required details.                                               | [Registration Page](https://drive.google.com/file/d/1Jv-UL_R34pYHOPJywH04H0a0leiNDQku/view?usp=sharing) |
+| Login          | Student & Instructor   | Login page for registered users to access their account by entering email and password.                       | [Login Page](https://drive.google.com/file/d/1t6eB-JdU-0uQiewQ7s7oBqq23VD4hySN/view?usp=sharing) |
+| Dashboard      | Instructor| Instructor's main dashboard displaying course stats, enrollments, and earnings.                               | [Dashboard Screenshot](https://drive.google.com/file/d/1eBtvK5-yg8KnxAF1xaKnFM-gFdudLtWw/view?usp=sharing) |
+| Single Course| Student & Instructor| Single course where user can see all the details regrading particular course.       | [Single Course Page](https://drive.google.com/file/d/1z9ZqjtnMuVn755wgyQ1zi10bF9d9NZH7/view?usp=sharing) |
+| Curriculum     | Student & Instructor| Curriculum page where instructors upload single or bulk lectures and arrange course content.                  | [Curriculum Screenshot](https://drive.google.com/file/d/1fFvlyuNq38CD6CEz73fNDtHk_dCohlS0/view?usp=sharing) |
+| Course Image   | Instructor   | Page displaying course image uploaded by instructor.          | [Course Image](https://drive.google.com/file/d/1FGa9We5dmXYN-nJ9A4XjFjKZDpv3YFmC/view?usp=sharing) |
+| Instructor Dashboard   | Instructor   | Page where all the course is visible when instructor publish any course.                          | [Instructor Dashboard](https://drive.google.com/file/d/1eBtvK5-yg8KnxAF1xaKnFM-gFdudLtWw/view?usp=sharing) |
+| Course Categories | Student| Page where students can filter course and choose a course which they want to enroll.                            | [Course Details Screenshot](https://drive.google.com/file/d/1u_KbCJt1wv0N3V8MoevnaIdnm_xIHfwz/view?usp=sharing) |
+
